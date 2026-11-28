@@ -62,6 +62,30 @@ accuracy and relevance of the text decide what the model learns.
 
 Built to show my evaluation methods in the open. None of it comes from client work.
 
+#### Agents & software engineering evaluation
+
+**[agentic-terminal-task](https://github.com/rsritusharma42/agentic-terminal-task)**
+A Terminal-Bench-style agent task: Docker sandbox, instruction, reference solution and hidden
+tests aimed at five traps. Verified in Docker against correct, naive and tampering solutions.
+`Docker · Bash · Python · pytest`
+
+**[agent-trajectory-audits](https://github.com/rsritusharma42/agent-trajectory-audits)**
+Step-by-step audits of agent runs: the first wrong step, claims checked against evidence,
+and separate scores for success, process, honesty and efficiency.
+`Agentic workflows · Long-horizon QA`
+
+**[code-review-eval](https://github.com/rsritusharma42/code-review-eval)**
+Six model-written functions (five subtle bugs and one correct, to catch false positives) with
+hidden tests, an answer key, a review rubric and graded reviews.
+`Python · SWE evaluation`
+
+**[prompt-eval-library](https://github.com/rsritusharma42/prompt-eval-library)**
+Prompt templates for LLM-as-judge grading, pairwise preference, instruction-following and
+false-premise probes, and trajectory audits, with the reasoning and pitfalls for each.
+`Prompt engineering · LLM-as-judge`
+
+#### Benchmarks, rubrics & training data
+
 **[llm-reasoning-traps](https://github.com/rsritusharma42/llm-reasoning-traps)**
 25 short problems that catch reasoning shortcuts. Each has a reference answer, the typical
 wrong answer, a worked explanation and grading rules a machine can check.
