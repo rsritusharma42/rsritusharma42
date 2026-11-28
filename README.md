@@ -2,6 +2,8 @@
 
 **AI LLM auditor: I evaluate and benchmark AI models and agents, and design the rubrics and tasks that make those results trustworthy.**
 
+📄 **[Resume (PDF)](Ritu_Sharma_resume.pdf)** · [LinkedIn](https://www.linkedin.com/in/ritu-sharma-14333998/)
+
 I audit how well large language models and AI agents reason, write code and finish long,
 multi-step tasks. My work spans AI evaluation and benchmarking, prompt engineering, rubric
 design, agentic workflows and quality assurance, with a focus on software engineering
